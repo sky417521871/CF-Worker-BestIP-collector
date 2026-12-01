@@ -6,7 +6,6 @@ const AUTO_TEST_MAX_IPS = 200;
 const ipSources = [
   "https://ip.164746.xyz",
   "https://stock.hostmonit.com/CloudFlareYes",
-  "https://cf.090227.xyz",
   "https://api.uouin.com/cloudflare.html",
   "https://addressesapi.090227.xyz/CloudFlareYes",
   "https://addressesapi.090227.xyz/ip.164746.xyz",
