@@ -1,6 +1,8 @@
 //V2.6 AI整合版 - 多接口轮询获取IP + 管理员登录 + Token管理 + 自动测速
-const FAST_IP_COUNT = 8;
-const AUTO_TEST_MAX_IPS = 200;
+//需要到CF worker环境变量里添加 ADMIN_PASSWORD，网页增加Token管理，登陆后可用
+// 自定义优质IP数量
+const FAST_IP_COUNT = 8; // 修改这个数字来自定义优质IP数量
+const AUTO_TEST_MAX_IPS = 200; // 自动测速的最大IP数量，避免测速过多导致超时
 
 // ========== IP源配置 + 轮询获取函数 ==========
 const ipSources = [
